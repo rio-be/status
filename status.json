@@ -2,7 +2,7 @@
   "overall": "ok",
   "server": {
     "state": "ok",
-    "detail": "answered in 418 ms"
+    "detail": "answered in 494 ms"
   },
   "edges": {
     "watched": 0,
@@ -11,5 +11,5 @@
     "checked_at": null
   },
   "changed_at": "2026-10-27T19:29:30+00:00",
-  "checked_at": "2026-12-25T17:29:35+00:00"
+  "checked_at": "2026-12-26T02:16:49+00:00"
 }
